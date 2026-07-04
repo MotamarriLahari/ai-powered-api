@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./ml_models:/app/ml_models
+    env_file:
+      - .env
+    restart: unless-stopped
